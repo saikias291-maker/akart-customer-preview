@@ -1,1 +1,0 @@
-# AKART Customer App Preview
